@@ -1,0 +1,4 @@
+run_id,epoch,train_loss,val_loss,val_ppl,epoch_time_sec,cumulative_steps,cumulative_tokens
+model_small,1,5.298498,4.610487,100.5331,214.16,2784,22806528
+model_small,2,4.526394,4.324248,75.5087,194.44,5568,45613056
+model_small,3,4.319781,4.174384,64.9998,198.39,8352,68419584

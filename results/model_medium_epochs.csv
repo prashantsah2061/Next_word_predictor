@@ -1,0 +1,2 @@
+run_id,epoch,train_loss,val_loss,val_ppl,epoch_time_sec,cumulative_steps,cumulative_tokens
+model_medium,1,5.293812,4.556773,95.2755,274.16,2784,22806528

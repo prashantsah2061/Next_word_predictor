@@ -1,0 +1,3 @@
+run_id,epoch,train_loss,val_loss,val_ppl,epoch_time_sec,cumulative_steps,cumulative_tokens
+test_logging,1,7.770888,7.192067,1328.847,2.83,50,204800
+ 
